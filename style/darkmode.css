@@ -1,0 +1,133 @@
+#darkmode:checked~.homepage .navbar{
+background-color: black;
+
+}
+#darkmode:checked~.homepage  .navbar .logo{
+    color:white;
+
+}
+#darkmode:checked~.homepage .navbar .dot{
+    color:#C17E1F;
+}
+#darkmode:checked~.homepage .navbar .checkboxes label{
+    color:white;
+}
+
+#darkmode:checked~.homepage .hero-container {
+    background-color: #252525;
+}
+#darkmode:checked~.homepage .hero-container .hero-content h1{
+    color:white;
+}
+#darkmode:checked~.homepage .hero-container .hero-content p{
+    color:#4F4F5A;
+}
+#darkmode:checked~.homepage .buttons .table-button{
+background-color:#D58B23;
+color:black;
+}
+#darkmode:checked~.homepage .buttons .video-button i{
+border-color:#D58B23;
+border-right-color:transparent;
+color:white;
+background-color: transparent;
+}
+
+#darkmode:checked~.homepage .buttons .video-button{
+    color:white;
+}
+#darkmode:checked~.chefs-section{
+    h3{
+        color:white;
+    }
+    p{
+        color:white;
+    }
+    .custom-shape-divider-bottom-1745155423 .shape-fill {
+        fill:#201616 ;
+    }
+    .chef-content{
+        background-color: #202020;
+        h2{
+            color:white;
+        }
+       p{
+        color:white;
+        span{
+        color:#D58B23;
+    }} 
+    }
+    
+    .card-container{
+        background-color:#202020;
+    }
+
+    .card{
+        background-color: #201616;
+    }
+
+}
+
+#darkmode:checked ~ .gallery{
+    background-color:#252525;
+    .gallery-content{
+        p{
+            color:white;
+
+        }
+        h2{
+            color:white;
+        }
+        span{
+            color: #D58B23;
+        }
+    }
+   
+
+    
+}
+#darkmode:checked ~ .contact-section{
+    background-color:#202020 ;
+    .sub-heading{
+        color:white;
+    }
+    .sm-subheading{
+        color:white;
+    }
+    span{
+        color:#D58B23
+    }
+     .contact-card{
+        background-color: #252525;
+        h3{
+            color:white;
+        }
+        p{
+            color:white;
+        }
+i{
+    background-color: #D58B23;
+}
+    }
+    .message{
+        background-color: #252525;
+        button{
+            background-color: #D58B23;
+        }
+    }
+}
+#darkmode:checked~.footer {
+    span{
+        color:#D58B23;
+    }
+    .newsletter{
+        button{
+            background-color: #D58B23;
+        }
+    }
+.get-in-touch{
+    i{
+        color: #D58B23;
+    }
+}
+}

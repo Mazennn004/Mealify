@@ -1,0 +1,152 @@
+.chefs-section{
+    width:100%;
+    
+}
+.chef-content{
+    background-color: white;
+    text-align: center;
+    padding:50px;
+    
+}
+.sub-heading{
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 400;
+    color:#7F7F90;
+   
+}
+.sm-subheading{
+    font-family: "Amatic SC";
+    font-size:50px;
+    color:#212529;
+   
+}
+.sm-subheading span{
+
+color:#CE1212;
+}
+.card-container{
+    width:100%;
+    background-color: white;
+  display: flex;
+flex-wrap: wrap;
+padding:20px;
+gap:50px;
+}
+.socialmedia{
+    background-color: transparent;
+   width: 100px;
+   position:absolute;
+   top:100px;
+   right:0;
+   transform: translateX(100%);
+   transition:transform 0.2s 1s;
+    
+}
+.socialmedia ul{
+    list-style: none;
+  background-color: transparent;
+}
+.socialmedia ul i{
+    font-size: 25px;
+    color:#46454C;
+    padding:10px;
+    background-color: rgba(255,255, 255, 0.4);
+   width: 100%;
+   text-align: center;
+   
+}
+
+.title-chef p{
+    font-size:14px;
+    color:#7F7F90;
+
+}
+.card{
+    background-color: white;
+    width:100%;
+    border-radius: 10px;
+    text-align: center;
+   
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    
+}
+.card-container .description {
+    font-family: "Open Sans";
+    color:#7F7F90;
+    font-size:15px;
+    font-style: italic;
+    padding:20px;
+
+}
+.card-container h3{
+    font-family:"Inter";
+    font-size:18px;
+    font-weight: 700px;
+    color:#212529;
+   padding-top:10px;
+    
+}
+.chef-pic{
+    width:100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.chef-pic img{
+    width:100%;
+}
+
+
+.chef-pic2{
+    width:100%;
+    position: relative;
+    overflow: hidden;
+    border-radius:10px;
+}
+.chef-pic2 img{
+    width:100%;
+}
+
+
+
+.chef-pic3{
+    width:100%;
+    position: relative;
+    overflow: hidden;
+    border-radius:10px;
+
+}
+.chef-pic3 img{
+    width:100%;
+}
+.card{
+    transition: transform 0.5s;
+    
+}
+.card:hover{
+    transform: scale(105%);
+    
+}
+.card:hover .socialmedia{
+transform: translate(0%);
+}
+.custom-shape-divider-bottom-1745155423 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom-1745155423 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 50px;
+}
+
+.custom-shape-divider-bottom-1745155423 .shape-fill {
+    fill: #FFFFFF;
+}
